@@ -64,8 +64,6 @@ Ces résultats correspondent à mes propres essais. Les performances peuvent var
 
 Ma configuration personnelle est fournie
 
-Je partage également ma configuration personnelle directement dans le projet pour permettre aux autres utilisateurs de partir d'une base déjà préparée.
-
 Vous n'êtes absolument pas obligés de conserver mes paramètres.
 
 Vous pouvez librement :

@@ -19,11 +19,11 @@ Améliorer les outils de diagnostic et de dépannage.
 Proposer des fonctionnalités graphiques supplémentaires avec OptiScaler et ReShade.
 Améliorer le rendu des couleurs avec les modes HD et HDR.
 
-Nom exact du projet et de l'archive à récupérer :
+Nom exact du projet et des archives à télécharger :
 
-Vodka-AMD-Launcher.zip
+Téléchargez Vodka-AMD-Launcher-main.zip ainsi que Vodka-AMD-Launcher-part.zip.
 
-Le dépôt principal
+Le dépôt Original Ne dispose pas du pack d'extension pour tous les GPU C'est pour ça que j'ai modifié le dépôt Pour l'améliorer !
 
 https://github.com/ihateturtles41sigma/larp-rdna1
 

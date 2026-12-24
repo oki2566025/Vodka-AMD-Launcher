@@ -1,0 +1,4 @@
+stall: no frame begun for 20 s (frame 14); the submitting thread is between submissions (of 0 lists) for 20098.8 ms; 1 threads of ours noted a wait (5 more idle); guards' lock free (last taken by thread 11592 "" 101 ms ago), journal's free (last taken by thread 0 "" 34295 ms ago); reads in place 1 (first [(4761, 7ff9100fb000, 7ff9100fc000)]), changes of mapping [], threads waiting 0
+  thread 15232 "larp-relay": CardWait at 0x0 for 20184 ms
+stall: card wait for the relay exceeded LARP_CARD_WAIT_BOUND_S after 30 s, submissions started 56, finished 52; the submitting thread is between submissions (of 0 lists) for 30020.5 ms; 1 threads of ours noted a wait (5 more idle); guards' lock free (last taken by thread 10480 "dstorage 0" 84 ms ago), journal's free (last taken by thread 0 "" 44217 ms ago); reads in place 0 (first []), changes of mapping [], threads waiting 0
+  thread 15232 "larp-relay": CardWait at 0x0 for 30106 ms

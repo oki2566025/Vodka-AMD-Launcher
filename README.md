@@ -1,6 +1,6 @@
 VODKA AMD & NVIDIA — LANCEUR UNIVERSEL
 LARP — Édition Compatibilité GPU Étendue
-AMD Radeon & NVIDIA GeForce — GTA VI Ultimate Edition — Configuration communautaire Viv City
+AMD Radeon & NVIDIA GeForce — GTA VI Ultimate Edition — Configuration communautaire Vice City
 1. PRÉSENTATION DU PROJET
 
 Une mise à jour majeure de compatibilité pour les cartes graphiques AMD Radeon et NVIDIA GeForce.

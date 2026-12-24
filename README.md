@@ -826,4 +826,27 @@ Plus de compatibilité. Plus de possibilités. Davantage de personnalisation gra
 
 Une configuration que vous gardez entièrement sous votre contrôle.
 
+🔧 MISE À JOUR DU DÉPÔT — PATCH AMD RADEON RX & NVIDIA GEFORCE GTX
+
+Le dépôt VODKA AMD & NVIDIA — LARP bénéficie d'une mise à jour intégrant des améliorations et des adaptations de compatibilité pour les cartes graphiques AMD Radeon RX et NVIDIA GeForce GTX.
+
+Cette mise à jour s'appuie notamment sur les travaux communautaires et les projets suivants :
+
+Projets de référence
+Patch LARP NoMesh AMD : https://github.com/itszzshotz/larp-nomesh-patch
+Vodka Legacy v0.8.11 : https://github.com/cgz12345/vodka-legacy/releases/tag/v0.8.11
+Objectifs de la mise à jour
+Améliorer la compatibilité des GPU AMD Radeon RX.
+Intégrer les correctifs NoMesh destinés aux configurations compatibles.
+Étendre les possibilités de lancement sur les anciennes cartes NVIDIA GeForce GTX.
+Améliorer les configurations de lancement AMD et NVIDIA.
+Adapter les paramètres selon les générations de GPU.
+Faciliter l'utilisation du lanceur Vodka.
+
+Les travaux concernent notamment les architectures AMD RDNA 1, RDNA 2, RDNA 3 et RDNA 4, ainsi que plusieurs générations NVIDIA GeForce GTX.
+
+Important : la compatibilité dépend du GPU, des pilotes et de la configuration utilisée. Tous les modèles ne sont pas nécessairement validés sur matériel physique.
+
+L'objectif reste de proposer un lanceur AMD et NVIDIA plus accessible, avec davantage de possibilités de compatibilité et de personnalisation.
+
 Bon jeu à tous !
